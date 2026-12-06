@@ -1,4 +1,4 @@
-<h1 align="center">Francisco López | DAM Student & Software Developer</h1>
+<h1 align="center">Francisco López | DAM & Software Developer</h1>
 
 <h3 align="center">Java · Python · React · Spring Boot</h3>
 
