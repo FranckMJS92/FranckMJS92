@@ -22,7 +22,7 @@
 
 ## 👨🏽‍💻 About Me
 
-I am a **Multiplatform Application Development student** with a strong interest in software development and continuous learning.
+I am a **Multiplatform Application Development ** with a strong interest in software development and continuous learning.
 
 My strongest technical foundation is in **Java** and **Python**, which have been the main languages throughout my training. I have also worked with **React** and **Tailwind CSS** for frontend development, and with **Spring Boot** for backend applications.
 
