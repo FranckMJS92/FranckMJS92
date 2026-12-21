@@ -3,7 +3,7 @@
 <h3 align="center">Java · Python · React · Spring Boot</h3>
 
 <p align="center">
-  Multiplatform Application Development student passionate about software development, continuous learning, and building practical solutions.
+  Multiplatform Application Development passionate about software development, continuous learning, and building practical solutions.
 </p>
 
 <p align="center">
